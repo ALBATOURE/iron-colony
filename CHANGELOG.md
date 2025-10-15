@@ -4,3 +4,4 @@
 - 2025-10-11: add whitelist merkle verification
 - 2025-10-11: improve error handling in deploy script
 - 2025-10-12: add whitelist merkle verification
+- 2025-10-15: update README with setup instructions
