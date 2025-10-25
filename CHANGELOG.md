@@ -6,3 +6,4 @@
 - 2025-10-12: add whitelist merkle verification
 - 2025-10-15: update README with setup instructions
 - 2025-10-15: wire up wallet connect
+- 2025-10-25: add CI workflow
