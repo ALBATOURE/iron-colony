@@ -9,3 +9,4 @@
 - 2025-10-25: add CI workflow
 - 2025-10-26: add .env.example
 - 2025-10-26: update README with setup instructions
+- 2025-10-28: add collection config
