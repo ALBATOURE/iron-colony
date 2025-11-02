@@ -11,3 +11,4 @@
 - 2025-10-26: update README with setup instructions
 - 2025-10-28: add collection config
 - 2025-10-31: reduce contract size
+- 2025-11-02: fix nonce handling in mint
